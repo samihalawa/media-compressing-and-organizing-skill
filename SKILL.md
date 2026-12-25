@@ -1,6 +1,6 @@
 ---
 name: media-compressing-and-organizing-skill
-description: Compress, deduplicate, rename, index and organize video and audio files (downloads, courses, lessons, recordings, podcasts, archives) with ffmpeg, safely and in bulk, and optionally attach them to Apple Notes. Use when asked to compress, shrink, re-encode, clean up, organize, rename, dedupe, catalogue or move videos or audios, free disk space taken by media, build a course or audio archive, or put media files into Notes.
+description: "Compress, deduplicate, rename, index and organize video and audio files (downloads, courses, lessons, recordings, podcasts, archives) with ffmpeg, safely and in bulk, and optionally attach them to Apple Notes."
 ---
 
 # Media Compressing And Organizing
